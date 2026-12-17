@@ -6,6 +6,12 @@ Take-home assessment submission – Mehak Pasricha
 ## Key assumption
 For this assessment, I have assumed that Chubb already sells auto insurance on a legacy system. It now plans to launch a new home and auto product on its existing modernised, centralised platforms. Every platform already exists, so the workflows, screens and other additions for home and auto are configured and designed on them, not built from scratch.
 
+## Working assumption
+Plans, effort estimates, risks and dependencies reflect cross-functional stakeholder alignment, using initial estimates from each system owner, to be confirmed in discovery.
+
+## Project start
+The plan assumes the project starts on 1 March 2027 (day 0). Slide 5 shows calendar dates; the other slides and the workbooks use day numbers for dependency and critical-path tracking. Weekend milestones move to the previous working day.
+
 ## What's in the zip
 
 **1. Start here (main pack, tasks 1–9)**
